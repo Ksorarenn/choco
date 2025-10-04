@@ -5,15 +5,17 @@ public class Main {
         int money = in.nextInt();
         int price = in.nextInt();
         int wrap = in.nextInt();
-        System.out.println("Количество шоколадок: " + chocoCounter(money,price,wrap));
+        Solution.chocoCounter(money,price,wrap);
     }
-    static int chocoCounter(int money,int price,int wrap){
+}
+class Solution{
+    static void chocoCounter(int money,int price, int wrap){
         int result;
         if(money==price){
-            return 1;
+            System.out.println("Коичество шоколадок: 1");
         }
         int amountOfWraps = money / price;
         result = amountOfWraps + (amountOfWraps / wrap);
-        return result;
+        System.out.println("Коичество шоколадок: " + result);
     }
 }
